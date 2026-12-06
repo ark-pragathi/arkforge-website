@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ARK Forge | Intelligent Software, Cloud SaaS &amp; Enterprise AI</title>
+  <meta name="description" content="ARK Forge builds proprietary software products, multi-tenant cloud SaaS platforms, and applied AI/ML solutions, alongside strategic cloud modernization and IT consultancy from Hyderabad, India." />
+  <meta name="theme-color" content="#0B1120" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:title" content="ARK Forge | Intelligent Software, Cloud SaaS & Enterprise AI" />
+  <meta property="og:description" content="Engineering-led software product, cloud SaaS, applied AI/ML, and enterprise modernization partner based in Hyderabad, India." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://arkforge.in" />
+
+  <!-- Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%230B1120'/%3E%3Cpath d='M10 13h20l-3.5 6H13.5L10 13zm4.5 8h11l2.5 6H12l2.5-6z' fill='%2338BDF8'/%3E%3C/svg%3E" />
+
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            forge: {
+              950: '#070B14',
+              900: '#0B1120',
+              850: '#10182C',
+              800: '#162038',
+              700: '#1E293B',
+            },
+            accent: {
+              400: '#38BDF8',
+              500: '#0EA5E9',
+              600: '#0284C7',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Subtle architectural grid background for hero and dark sections */
+    .bg-forge-grid {
+      background-image:
+        linear-gradient(to right, rgba(148, 163, 184, 0.06) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(148, 163, 184, 0.06) 1px, transparent 1px);
+      background-size: 48px 48px;
+    }
+
+    /* Subtle radial glow behind hero headline */
+    .hero-glow {
+      background: radial-gradient(circle at 50% 0%, rgba(14, 165, 233, 0.16) 0%, rgba(11, 17, 32, 0) 68%);
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans antialiased selection:bg-sky-500 selection:text-white">
+
+  <!-- ===================================================================== -->
+  <!-- STICKY NAVIGATION BAR                                                 -->
+  <!-- ===================================================================== -->
+  <header id="navbar" class="sticky top-0 z-50 w-full bg-forge-900/95 backdrop-blur-md border-b border-slate-800/80 transition-shadow duration-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-18 py-4">
+        <!-- Brand Logo -->
+        <a href="#" class="flex items-center gap-3 group focus:outline-none">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-slate-800 to-slate-900 border border-slate-700/80 flex items-center justify-center shadow-inner group-hover:border-sky-400/60 transition-colors">
+            <!-- Custom Geometric Anvil / Forge SVG Mark -->
+            <svg class="w-6 h-6 text-sky-400" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M5 9.5H27L23.5 15.5H8.5L5 9.5Z" fill="currentColor" />
+              <path d="M10.5 17.5H21.5L24.5 23.5H7.5L10.5 17.5Z" fill="currentColor" fill-opacity="0.72" />
+              <path d="M13 6.5H19" stroke="#7DD3FC" stroke-width="2" stroke-linecap="round" />
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-display font-extrabold text-lg tracking-wider text-white leading-none">
+              ARK <span class="text-sky-400">FORGE</span>
+            </span>
+            <span class="text-[11px] font-medium tracking-widest uppercase text-slate-400 mt-1">
+              Cloud &bull; SaaS &bull; AI Systems
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex items-center gap-8" aria-label="Primary Navigation">
+          <a href="#capabilities" class="text-sm font-medium text-slate-300 hover:text-white transition-colors">Capabilities</a>
+          <a href="#focus" class="text-sm font-medium text-slate-300 hover:text-white transition-colors">Products &amp; AI</a>
+          <a href="#approach" class="text-sm font-medium text-slate-300 hover:text-white transition-colors">Approach</a>
+          <a href="#about" class="text-sm font-medium text-slate-300 hover:text-white transition-colors">About</a>
+          <a href="#contact" class="text-sm font-medium text-slate-300 hover:text-white transition-colors">Contact</a>
+        </nav>
+
+        <!-- Desktop Primary CTA + Mobile Menu Button -->
+        <div class="flex items-center gap-3">
+          <a href="#contact" class="hidden sm:inline-flex items-center justify-center px-4 py-2.5 rounded-xl text-sm font-semibold text-white bg-sky-500 hover:bg-sky-400 shadow-sm shadow-sky-500/20 transition-all">
+            Start a Conversation
+          </a>
+
+          <!-- Mobile Menu Toggle -->
+          <button
+            id="mobile-menu-btn"
+            type="button"
+            class="md:hidden inline-flex items-center justify-center p-2.5 rounded-xl text-slate-300 hover:text-white hover:bg-slate-800 border border-slate-700/70 focus:outline-none"
+            aria-controls="mobile-menu"
+            aria-expanded="false"
+            aria-label="Toggle navigation menu"
+          >
+            <svg id="menu-icon-open" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg id="menu-icon-close" class="hidden w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div id="mobile-menu" class="hidden md:hidden bg-forge-900 border-t border-slate-800 px-4 pt-3 pb-5 space-y-2">
+      <a href="#capabilities" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-base font-medium text-slate-200 hover:bg-slate-800 hover:text-white">Capabilities</a>
+      <a href="#focus" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-base font-medium text-slate-200 hover:bg-slate-800 hover:text-white">Products &amp; AI</a>
+      <a href="#approach" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-base font-medium text-slate-200 hover:bg-slate-800 hover:text-white">Approach</a>
+      <a href="#about" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-base font-medium text-slate-200 hover:bg-slate-800 hover:text-white">About</a>
+      <a href="#contact" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-base font-medium text-slate-200 hover:bg-slate-800 hover:text-white">Contact</a>
+      <div class="pt-2">
+        <a href="#contact" class="mobile-nav-link block w-full text-center px-4 py-3 rounded-xl text-sm font-semibold text-white bg-sky-500 hover:bg-sky-400">
+          Start a Conversation
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =================================================================== -->
+    <!-- HERO SECTION                                                        -->
+    <!-- =================================================================== -->
+    <section class="relative bg-forge-900 bg-forge-grid text-white overflow-hidden border-b border-slate-800">
+      <div class="hero-glow absolute inset-0 pointer-events-none"></div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-20 pb-24 sm:pt-28 sm:pb-32">
+        <div class="max-w-4xl">
+          <!-- Location & Positioning Badge -->
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-800/90 border border-slate-700/80 text-xs sm:text-sm font-medium text-sky-300 mb-7">
+            <span class="w-2 h-2 rounded-full bg-sky-400 animate-pulse"></span>
+            <span>Enterprise Software Engineering &bull; Hyderabad, India</span>
+          </div>
+
+          <!-- Primary Headline -->
+          <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-6xl tracking-tight text-white leading-[1.12]">
+            Forging Intelligent Software, Cloud SaaS &amp; <span class="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 via-cyan-300 to-blue-400">Enterprise AI.</span>
+          </h1>
+
+          <!-- Subheadline -->
+          <p class="mt-6 text-base sm:text-xl text-slate-300 leading-relaxed max-w-3xl">
+            ARK Forge builds proprietary software products, multi-tenant cloud platforms, and applied AI solutions—while partnering with organizations on cloud modernization and system architecture.
+          </p>
+
+          <!-- Primary & Secondary CTAs -->
+          <div class="mt-9 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+            <a href="#capabilities" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl text-sm sm:text-base font-semibold text-white bg-sky-500 hover:bg-sky-400 shadow-lg shadow-sky-500/20 transition-all">
+              <span>Explore Capabilities</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+              </svg>
+            </a>
+            <a href="#contact" class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl text-sm sm:text-base font-semibold text-slate-200 bg-slate-800/90 hover:bg-slate-800 border border-slate-700 hover:border-slate-600 transition-all">
+              Get in Touch
+            </a>
+          </div>
+        </div>
+
+        <!-- Credibility / Core Pillars Strip -->
+        <div class="mt-16 pt-8 border-t border-slate-800/90">
+          <p class="text-xs font-semibold uppercase tracking-widest text-slate-400 mb-4">Core Engineering Pillars</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+            <div class="flex items-center gap-3 px-4 py-3 rounded-xl bg-slate-800/50 border border-slate-800">
+              <span class="w-2 h-2 rounded-full bg-sky-400 shrink-0"></span>
+              <span class="text-sm font-medium text-slate-200">Cloud-Native Architecture</span>
+            </div>
+            <div class="flex items-center gap-3 px-4 py-3 rounded-xl bg-slate-800/50 border border-slate-800">
+              <span class="w-2 h-2 rounded-full bg-cyan-400 shrink-0"></span>
+              <span class="text-sm font-medium text-slate-200">Applied AI &amp; Speech/Vision Workflows</span>
+            </div>
+            <div class="flex items-center gap-3 px-4 py-3 rounded-xl bg-slate-800/50 border border-slate-800">
+              <span class="w-2 h-2 rounded-full bg-blue-400 shrink-0"></span>
+              <span class="text-sm font-medium text-slate-200">Multi-Tenant SaaS</span>
+            </div>
+            <div class="flex items-center gap-3 px-4 py-3 rounded-xl bg-slate-800/50 border border-slate-800">
+              <span class="w-2 h-2 rounded-full bg-indigo-400 shrink-0"></span>
+              <span class="text-sm font-medium text-slate-200">Enterprise Modernization</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- CORE CAPABILITIES (4-CARD GRID)                                     -->
+    <!-- =================================================================== -->
+    <section id="capabilities" class="py-20 sm:py-28 bg-white border-b border-slate-200/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl">
+          <span class="text-xs font-bold uppercase tracking-widest text-sky-600">What We Do</span>
+          <h2 class="mt-2 font-display font-bold text-3xl sm:text-4xl text-slate-900 tracking-tight">
+            Core Engineering &amp; Advisory Capabilities
+          </h2>
+          <p class="mt-4 text-base sm:text-lg text-slate-600 leading-relaxed">
+            From incubating vertical SaaS platforms to modernizing mission-critical enterprise architectures, we deliver resilient software built for production scale.
+          </p>
+        </div>
+
+        <div class="mt-14 grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+          <!-- Card 1: Proprietary Software & Cloud SaaS -->
+          <div class="group p-7 sm:p-8 rounded-2xl bg-slate-50 border border-slate-200/90 hover:border-sky-500/50 hover:bg-white hover:shadow-xl hover:shadow-slate-200/50 transition-all">
+            <div class="w-12 h-12 rounded-xl bg-sky-500/10 border border-sky-500/20 text-sky-600 flex items-center justify-center mb-6 group-hover:bg-sky-500 group-hover:text-white transition-colors">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 7.5l-9-5.25L3 7.5m18 0l-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9" />
+              </svg>
+            </div>
+            <h3 class="font-display font-bold text-xl text-slate-900">
+              Proprietary Software &amp; Cloud SaaS
+            </h3>
+            <p class="mt-3 text-slate-600 leading-relaxed">
+              End-to-end design, multi-tenant architecture, and lifecycle engineering of scalable B2B and domain-specific SaaS applications with clean tenant isolation and subscription readiness.
+            </p>
+            <div class="mt-5 pt-5 border-t border-slate-200/70 flex flex-wrap gap-2">
+              <span class="px-2.5 py-1 rounded-lg bg-white border border-slate-200 text-xs font-medium text-slate-700">Multi-Tenant SaaS</span>
+              <span class="px-2.5 py-1 rounded-lg bg-white border border-slate-200 text-xs font-medium text-slate-700">Product Engineering</span>
+              <span class="px-2.5 py-1 rounded-lg bg-white border border-slate-200 text-xs font-medium text-slate-700">RBAC &amp; Metering</span>
+            </div>
+          </div>
+
+          <!-- Card 2: Applied AI & Machine Learning -->
+          <div class="group p-7 sm:p-8 rounded-2xl bg-slate-50 border border-slate-200/90 hover:border-sky-500/50 hover:bg-white hover:shadow-xl hover:shadow-slate-200/50 transition-all">
+            <div class="w-12 h-12 rounded-xl bg-sky-500/10 border border-sky-500/20 text-sky-600 flex items-center justify-center mb-6 group-hover:bg-sky-500 group-hover:text-white transition-colors">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09zM18.259 8.715L18 9.75l-.259-1.035a3.375 3.375 0 00-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 002.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 002.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 00-2.456 2.456z" />
+              </svg>
+            </div>
+            <h3 class="font-display font-bold text-xl text-slate-900">
+              Applied AI &amp; Machine Learning
+            </h3>
+            <p class="mt-3 text-slate-600 leading-relaxed">
+              Production AI pipelines, multilingual Indian speech-to-text integrations, medical and domain imaging workflows, and governed LLM enablement tailored to real operational data.
+            </p>
+            <div class="mt-5 pt-5 border-t border-slate-200/70 flex flex-wrap gap-2">
+              <span class="px-2.5 py-1 rounded-lg bg-white border border-slate-200 text-xs font-medium text-slate-700">Multilingual ASR</span>
+              <span class="px-2.5 py-1 rounded-lg bg-white border border-slate-200 text-xs font-medium text-slate-700">Vision &amp; Imaging AI</span>
+              <span class="px-2.5 py-1 rounded-lg bg-white border border-slate-200 text-xs font-medium text-slate-700">LLM Workflows</span>
+            </div>
+          </div>
+
+          <!-- Card 3: Cloud Modernization & Architecture -->
+          <div class="group p-7 sm:p-8 rounded-2xl bg-slate-50 border border-slate-200/90 hover:border-sky-500/50 hover:bg-white hover:shadow-xl hover:shadow-slate-200/50 transition-all">
+            <div class="w-12 h-12 rounded-xl bg-sky-500/10 border border-sky-500/20 text-sky-600 flex items-center justify-center mb-6 group-hover:bg-sky-500 group-hover:text-white transition-colors">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15a4.5 4.5 0 004.5 4.5H18a3.75 3.75 0 001.332-7.257 3 3 0 00-3.758-3.848 5.25 5.25 0 00-10.233 2.33A4.502 4.502 0 002.25 15z" />
+              </svg>
+            </div>
+            <h3 class="font-display font-bold text-xl text-slate-900">
+              Cloud Modernization &amp; Architecture
+            </h3>
+            <p class="mt-3 text-slate-600 leading-relaxed">
+              Cloud-native transformation on AWS and Cloudflare, distributed system design, high-throughput API ecosystems, and infrastructure cost and performance optimization.
+            </p>
+            <div class="mt-5 pt-5 border-t border-slate-200/70 flex flex-wrap gap-2">
+              <span class="px-2.5 py-1 rounded-lg bg-white border border-slate-200 text-xs font-medium text-slate-700">AWS &amp; Edge Cloud</span>
+              <span class="px-2.5 py-1 rounded-lg bg-white border border-slate-200 text-xs font-medium text-slate-700">Distributed Systems</span>
+              <span class="px-2.5 py-1 rounded-lg bg-white border border-slate-200 text-xs font-medium text-slate-700">FinOps &amp; Scale</span>
+            </div>
+          </div>
+
+          <!-- Card 4: Strategic IT Consultancy & Managed Engineering -->
+          <div class="group p-7 sm:p-8 rounded-2xl bg-slate-50 border border-slate-200/90 hover:border-sky-500/50 hover:bg-white hover:shadow-xl hover:shadow-slate-200/50 transition-all">
+            <div class="w-12 h-12 rounded-xl bg-sky-500/10 border border-sky-500/20 text-sky-600 flex items-center justify-center mb-6 group-hover:bg-sky-500 group-hover:text-white transition-colors">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 6.75L22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3l-4.5 16.5" />
+              </svg>
+            </div>
+            <h3 class="font-display font-bold text-xl text-slate-900">
+              Strategic IT Consultancy &amp; Managed Engineering
+            </h3>
+            <p class="mt-3 text-slate-600 leading-relaxed">
+              Technical advisory, legacy application re-architecture, security hardening, and dedicated product engineering partnerships that accelerate roadmap delivery.
+            </p>
+            <div class="mt-5 pt-5 border-t border-slate-200/70 flex flex-wrap gap-2">
+              <span class="px-2.5 py-1 rounded-lg bg-white border border-slate-200 text-xs font-medium text-slate-700">Architecture Advisory</span>
+              <span class="px-2.5 py-1 rounded-lg bg-white border border-slate-200 text-xs font-medium text-slate-700">Legacy Modernization</span>
+              <span class="px-2.5 py-1 rounded-lg bg-white border border-slate-200 text-xs font-medium text-slate-700">Security Hardening</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- FLAGSHIP FOCUS & DOMAIN ENGINEERING                                 -->
+    <!-- =================================================================== -->
+    <section id="focus" class="py-20 sm:py-28 bg-forge-900 bg-forge-grid text-white border-b border-slate-800">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl">
+          <span class="text-xs font-bold uppercase tracking-widest text-sky-400">Products &amp; Domain Depth</span>
+          <h2 class="mt-2 font-display font-bold text-3xl sm:text-4xl text-white tracking-tight">
+            Flagship Focus &amp; Domain Engineering
+          </h2>
+          <p class="mt-4 text-base sm:text-lg text-slate-300 leading-relaxed">
+            Our product R&amp;D and engineering execution center on high-compliance, data-intensive vertical platforms where reliability and domain accuracy matter most.
+          </p>
+        </div>
+
+        <div class="mt-14 grid grid-cols-1 lg:grid-cols-2 gap-8">
+          <!-- Track 1: Vertical Healthcare & Clinical SaaS -->
+          <div class="p-8 sm:p-9 rounded-2xl bg-forge-850/90 border border-slate-800 hover:border-sky-500/40 transition-colors flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-4 mb-6">
+                <span class="inline-flex items-center px-3 py-1 rounded-lg bg-sky-500/15 border border-sky-400/30 text-xs font-semibold text-sky-300">
+                  Domain Track 01
+                </span>
+                <span class="text-xs font-medium text-slate-400">Healthcare &amp; Clinical Tech</span>
+              </div>
+
+              <h3 class="font-display font-bold text-2xl text-white">
+                Vertical Healthcare &amp; Clinical SaaS
+              </h3>
+              <p class="mt-3 text-slate-300 leading-relaxed">
+                Purpose-built multi-clinic Electronic Medical Record (EMR) platforms, specialty clinical consultation workflows, and structured diagnostic and medical imaging data pipelines designed for high-velocity outpatient and specialty care environments.
+              </p>
+
+              <ul class="mt-6 space-y-3 text-sm text-slate-300">
+                <li class="flex items-start gap-3">
+                  <svg class="w-5 h-5 text-sky-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+                  </svg>
+                  <span>Multi-clinic patient lifecycle management, longitudinal history, and structured specialty intake</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <svg class="w-5 h-5 text-sky-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+                  </svg>
+                  <span>Encrypted diagnostic attachment storage, ultrasound/MRI reporting workflows, and prescription automation</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <svg class="w-5 h-5 text-sky-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+                  </svg>
+                  <span>Strict tenant data isolation, role-based clinician access, and auditable cloud infrastructure</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="mt-8 pt-6 border-t border-slate-800 flex items-center justify-between text-xs text-slate-400">
+              <span>Multi-Tenant EMR &bull; Clinical Imaging</span>
+              <a href="#contact" class="font-semibold text-sky-400 hover:text-sky-300 inline-flex items-center gap-1">
+                Discuss Healthcare SaaS <span>&rarr;</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Track 2: Multilingual Voice & Enterprise AI Systems -->
+          <div class="p-8 sm:p-9 rounded-2xl bg-forge-850/90 border border-slate-800 hover:border-sky-500/40 transition-colors flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-4 mb-6">
+                <span class="inline-flex items-center px-3 py-1 rounded-lg bg-cyan-500/15 border border-cyan-400/30 text-xs font-semibold text-cyan-300">
+                  Domain Track 02
+                </span>
+                <span class="text-xs font-medium text-slate-400">Applied AI &amp; Speech Infrastructure</span>
+              </div>
+
+              <h3 class="font-display font-bold text-2xl text-white">
+                Multilingual Voice &amp; Enterprise AI Systems
+              </h3>
+              <p class="mt-3 text-slate-300 leading-relaxed">
+                Real-time Indian language speech-to-text automation, intelligent document extraction, and resilient cloud GPU/API orchestration that embed practical AI into everyday business and clinical operations.
+              </p>
+
+              <ul class="mt-6 space-y-3 text-sm text-slate-300">
+                <li class="flex items-start gap-3">
+                  <svg class="w-5 h-5 text-cyan-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+                  </svg>
+                  <span>Low-latency Indian multilingual voice transcription and structured field mapping</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <svg class="w-5 h-5 text-cyan-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+                  </svg>
+                  <span>Automated document parsing, clinical/enterprise summarization, and retrieval workflows</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <svg class="w-5 h-5 text-cyan-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+                  </svg>
+                  <span>Fault-tolerant model routing, fallback orchestration, and cost-controlled inference pipelines</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="mt-8 pt-6 border-t border-slate-800 flex items-center justify-between text-xs text-slate-400">
+              <span>Indian ASR &bull; AI Orchestration</span>
+              <a href="#contact" class="font-semibold text-cyan-400 hover:text-cyan-300 inline-flex items-center gap-1">
+                Explore AI Integration <span>&rarr;</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- ENGINEERING PHILOSOPHY / WHY ARK FORGE                              -->
+    <!-- =================================================================== -->
+    <section id="approach" class="py-20 sm:py-28 bg-slate-50 border-b border-slate-200/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl">
+          <span class="text-xs font-bold uppercase tracking-widest text-sky-600">How We Build</span>
+          <h2 class="mt-2 font-display font-bold text-3xl sm:text-4xl text-slate-900 tracking-tight">
+            Engineering Philosophy
+          </h2>
+          <p class="mt-4 text-base sm:text-lg text-slate-600 leading-relaxed">
+            Every system we architect is grounded in durable fundamentals—avoiding brittle shortcuts so your software scales cleanly with user and data growth.
+          </p>
+        </div>
+
+        <div class="mt-14 grid grid-cols-1 md:grid-cols-3 gap-8">
+          <!-- Principle 1 -->
+          <div class="p-8 rounded-2xl bg-white border border-slate-200/90 shadow-sm">
+            <div class="w-10 h-10 rounded-xl bg-slate-900 text-sky-400 font-display font-bold text-sm flex items-center justify-center mb-6">
+              01
+            </div>
+            <h3 class="font-display font-bold text-xl text-slate-900">
+              Architecture-First Execution
+            </h3>
+            <p class="mt-3 text-slate-600 leading-relaxed">
+              Built for multi-tenancy, clean data isolation, modular APIs, and predictable cloud economics from day one—eliminating costly rewrites as adoption grows.
+            </p>
+          </div>
+
+          <!-- Principle 2 -->
+          <div class="p-8 rounded-2xl bg-white border border-slate-200/90 shadow-sm">
+            <div class="w-10 h-10 rounded-xl bg-slate-900 text-sky-400 font-display font-bold text-sm flex items-center justify-center mb-6">
+              02
+            </div>
+            <h3 class="font-display font-bold text-xl text-slate-900">
+              Product Mindset + Advisory Rigor
+            </h3>
+            <p class="mt-3 text-slate-600 leading-relaxed">
+              Bridging strategic system architecture with hands-on shipping velocity—combining the discipline of enterprise engineering with the agility of a product venture.
+            </p>
+          </div>
+
+          <!-- Principle 3 -->
+          <div class="p-8 rounded-2xl bg-white border border-slate-200/90 shadow-sm">
+            <div class="w-10 h-10 rounded-xl bg-slate-900 text-sky-400 font-display font-bold text-sm flex items-center justify-center mb-6">
+              03
+            </div>
+            <h3 class="font-display font-bold text-xl text-slate-900">
+              Security &amp; Compliance by Design
+            </h3>
+            <p class="mt-3 text-slate-600 leading-relaxed">
+              Privacy-conscious data handling, granular role-based access control, encrypted storage, and production-grade observability baked into every layer.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- ABOUT ARK FORGE                                                     -->
+    <!-- =================================================================== -->
+    <section id="about" class="py-20 sm:py-28 bg-white border-b border-slate-200/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <!-- Left Narrative -->
+          <div class="lg:col-span-7">
+            <span class="text-xs font-bold uppercase tracking-widest text-sky-600">About ARK Forge</span>
+            <h2 class="mt-2 font-display font-bold text-3xl sm:text-4xl text-slate-900 tracking-tight">
+              An Engineering-Led Software &amp; Cloud Venture Rooted in Hyderabad.
+            </h2>
+            <p class="mt-5 text-base sm:text-lg text-slate-600 leading-relaxed">
+              Headquartered in <strong class="font-semibold text-slate-900">Hyderabad, Telangana, India</strong>, ARK Forge (<span class="font-medium text-slate-800">arkforge.in</span>) operates at the intersection of proprietary SaaS product creation, applied artificial intelligence, and enterprise cloud modernization.
+            </p>
+            <p class="mt-4 text-base text-slate-600 leading-relaxed">
+              Led by <strong class="font-semibold text-slate-900">Pragathi Kasireddy (Director)</strong> alongside deep architectural leadership across cloud-native software modernization, multi-tenant SaaS engineering, and enterprise AI enablement, we partner with founders, healthcare networks, and enterprise teams to turn complex operational requirements into dependable software systems.
+            </p>
+          </div>
+
+          <!-- Right Highlight Card -->
+          <div class="lg:col-span-5">
+            <div class="p-8 rounded-2xl bg-forge-900 text-white border border-slate-800 shadow-xl">
+              <div class="flex items-center gap-3 pb-6 border-b border-slate-800">
+                <div class="w-10 h-10 rounded-xl bg-sky-500/15 border border-sky-400/30 flex items-center justify-center text-sky-400">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 21h16.5M4.5 3h15M5.25 3v18m13.5-18v18M9 6.75h1.5m-1.5 3h1.5m-1.5 3h1.5m3-6H15m-1.5 3H15m-1.5 3H15M9 21v-3.375c0-.621.504-1.125 1.125-1.125h3.75c.621 0 1.125.504 1.125 1.125V21" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="font-display font-bold text-lg text-white">ARK Forge</h3>
+                  <p class="text-xs text-slate-400">Software Products &bull; Cloud &bull; AI Consultancy</p>
+                </div>
+              </div>
+
+              <dl class="mt-6 space-y-4 text-sm">
+                <div class="flex items-start justify-between gap-4">
+                  <dt class="text-slate-400">Headquarters</dt>
+                  <dd class="font-medium text-slate-100 text-right">Hyderabad, Telangana, India</dd>
+                </div>
+                <div class="flex items-start justify-between gap-4">
+                  <dt class="text-slate-400">Director</dt>
+                  <dd class="font-medium text-slate-100 text-right">Pragathi Kasireddy</dd>
+                </div>
+                <div class="flex items-start justify-between gap-4">
+                  <dt class="text-slate-400">Primary Domain</dt>
+                  <dd class="font-medium text-sky-400 text-right">arkforge.in</dd>
+                </div>
+                <div class="flex items-start justify-between gap-4">
+                  <dt class="text-slate-400">Focus Areas</dt>
+                  <dd class="font-medium text-slate-100 text-right">Cloud SaaS, Applied AI/ML, Modernization</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- CONTACT SECTION                                                     -->
+    <!-- =================================================================== -->
+    <section id="contact" class="py-20 sm:py-28 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+          <!-- Left Column: Direct Info & Engagement Models -->
+          <div class="lg:col-span-5 flex flex-col justify-between">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-widest text-sky-600">Contact Us</span>
+              <h2 class="mt-2 font-display font-bold text-3xl sm:text-4xl text-slate-900 tracking-tight">
+                Start a Conversation
+              </h2>
+              <p class="mt-4 text-base text-slate-600 leading-relaxed">
+                Whether you are launching a vertical SaaS product, integrating applied AI workflows, or modernizing enterprise cloud infrastructure, our team is ready to discuss your roadmap.
+              </p>
+
+              <!-- Direct Contact Details -->
+              <div class="mt-8 space-y-5">
+                <div class="flex items-start gap-4">
+                  <div class="w-10 h-10 rounded-xl bg-white border border-slate-200 text-sky-600 flex items-center justify-center shrink-0 shadow-xs">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="text-xs font-semibold uppercase tracking-wider text-slate-500">Email</p>
+                    <a href="mailto:contact@arkforge.in" class="mt-0.5 inline-block text-base font-semibold text-slate-900 hover:text-sky-600 transition-colors">
+                      contact@arkforge.in
+                    </a>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-4">
+                  <div class="w-10 h-10 rounded-xl bg-white border border-slate-200 text-sky-600 flex items-center justify-center shrink-0 shadow-xs">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="text-xs font-semibold uppercase tracking-wider text-slate-500">Location</p>
+                    <p class="mt-0.5 text-base font-semibold text-slate-900">Hyderabad, Telangana, India</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Engagement Models -->
+              <div class="mt-10 p-6 rounded-2xl bg-white border border-slate-200/90">
+                <h3 class="font-display font-bold text-sm uppercase tracking-wider text-slate-900">
+                  Engagement Models
+                </h3>
+                <ul class="mt-4 space-y-3 text-sm text-slate-600">
+                  <li class="flex items-center gap-2.5">
+                    <span class="w-1.5 h-1.5 rounded-full bg-sky-500"></span>
+                    <span><strong class="font-semibold text-slate-800">Product Co-Development:</strong> Zero-to-one SaaS &amp; AI platform builds</span>
+                  </li>
+                  <li class="flex items-center gap-2.5">
+                    <span class="w-1.5 h-1.5 rounded-full bg-sky-500"></span>
+                    <span><strong class="font-semibold text-slate-800">Cloud &amp; AI Advisory:</strong> Architecture audits, modernization &amp; AI roadmaps</span>
+                  </li>
+                  <li class="flex items-center gap-2.5">
+                    <span class="w-1.5 h-1.5 rounded-full bg-sky-500"></span>
+                    <span><strong class="font-semibold text-slate-800">Custom SaaS Engineering:</strong> Dedicated multi-tenant systems &amp; APIs</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Interactive Contact Form (Web3Forms Ready) -->
+          <div class="lg:col-span-7">
+            <div class="p-7 sm:p-10 rounded-2xl bg-white border border-slate-200/90 shadow-sm">
+              <h3 class="font-display font-bold text-xl text-slate-900">
+                Send Us a Project Brief
+              </h3>
+              <p class="mt-1.5 text-sm text-slate-600">
+                Share a few details about your goals and we will respond within one business day.
+              </p>
+
+              <!-- =========================================================== -->
+              <!-- WEB3FORMS CONFIGURATION:                                    -->
+              <!-- Active Web3Forms Access Key linked to contact@arkforge.in   -->
+              <!-- =========================================================== -->
+              <form id="contact-form" action="https://api.web3forms.com/submit" method="POST" class="mt-7 space-y-5">
+                <input type="hidden" name="access_key" id="web3forms-key" value="7785ad6a-f871-4bae-a8f4-a111df8ba99d" />
+                <input type="hidden" name="subject" value="New Inquiry from arkforge.in" />
+                <input type="hidden" name="from_name" value="ARK Forge Website" />
+                <!-- Honeypot spam protection -->
+                <input type="checkbox" name="botcheck" class="hidden" style="display: none;" />
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div>
+                    <label for="name" class="block text-sm font-medium text-slate-700 mb-1.5">Full Name <span class="text-rose-500">*</span></label>
+                    <input
+                      type="text"
+                      id="name"
+                      name="name"
+                      required
+                      placeholder="Your name"
+                      class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-300 text-slate-900 placeholder-slate-400 text-sm focus:outline-none focus:bg-white focus:border-sky-500 focus:ring-2 focus:ring-sky-500/20 transition-all"
+                    />
+                  </div>
+
+                  <div>
+                    <label for="email" class="block text-sm font-medium text-slate-700 mb-1.5">Work Email <span class="text-rose-500">*</span></label>
+                    <input
+                      type="email"
+                      id="email"
+                      name="email"
+                      required
+                      placeholder="you@company.com"
+                      class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-300 text-slate-900 placeholder-slate-400 text-sm focus:outline-none focus:bg-white focus:border-sky-500 focus:ring-2 focus:ring-sky-500/20 transition-all"
+                    />
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div>
+                    <label for="organization" class="block text-sm font-medium text-slate-700 mb-1.5">Organization</label>
+                    <input
+                      type="text"
+                      id="organization"
+                      name="organization"
+                      placeholder="Company or clinic name"
+                      class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-300 text-slate-900 placeholder-slate-400 text-sm focus:outline-none focus:bg-white focus:border-sky-500 focus:ring-2 focus:ring-sky-500/20 transition-all"
+                    />
+                  </div>
+
+                  <div>
+                    <label for="interest" class="block text-sm font-medium text-slate-700 mb-1.5">Area of Interest</label>
+                    <select
+                      id="interest"
+                      name="interest"
+                      class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-300 text-slate-900 text-sm focus:outline-none focus:bg-white focus:border-sky-500 focus:ring-2 focus:ring-sky-500/20 transition-all"
+                    >
+                      <option value="Proprietary Software & Cloud SaaS">Proprietary Software &amp; Cloud SaaS</option>
+                      <option value="Applied AI & Speech/Vision Systems">Applied AI &amp; Speech/Vision Systems</option>
+                      <option value="Cloud Modernization & Architecture">Cloud Modernization &amp; Architecture</option>
+                      <option value="Strategic IT Consultancy">Strategic IT Consultancy</option>
+                      <option value="Healthcare / Clinical SaaS">Healthcare / Clinical SaaS</option>
+                      <option value="Partnership / General Inquiry">Partnership / General Inquiry</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="message" class="block text-sm font-medium text-slate-700 mb-1.5">Project Brief <span class="text-rose-500">*</span></label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    rows="4"
+                    required
+                    placeholder="Briefly describe your product idea, technical challenge, or timeline..."
+                    class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-300 text-slate-900 placeholder-slate-400 text-sm focus:outline-none focus:bg-white focus:border-sky-500 focus:ring-2 focus:ring-sky-500/20 transition-all"
+                  ></textarea>
+                </div>
+
+                <!-- Inline Status Message Box (Replaces any browser alert) -->
+                <div id="form-status" class="hidden p-4 rounded-xl text-sm leading-relaxed" role="status" aria-live="polite"></div>
+
+                <div class="pt-1 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                  <button
+                    type="submit"
+                    id="submit-btn"
+                    class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl text-sm font-semibold text-white bg-forge-900 hover:bg-slate-800 shadow-sm transition-all cursor-pointer"
+                  >
+                    <span id="submit-btn-text">Send Message</span>
+                    <svg class="w-4 h-4 text-sky-400" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M6 12L3.269 3.126A59.768 59.768 0 0121.485 12 59.77 59.77 0 013.27 20.876L5.999 12zm0 0h7.5" />
+                    </svg>
+                  </button>
+                  <span class="text-xs text-slate-500">
+                    Or email directly at <a href="mailto:contact@arkforge.in" class="underline hover:text-slate-800">contact@arkforge.in</a>
+                  </span>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- FOOTER                                                                -->
+  <!-- ===================================================================== -->
+  <footer class="bg-forge-950 text-slate-400 border-t border-slate-900">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-8 border-b border-slate-800/80">
+        <!-- Footer Brand -->
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-xl bg-slate-900 border border-slate-800 flex items-center justify-center">
+            <svg class="w-5 h-5 text-sky-400" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M5 9.5H27L23.5 15.5H8.5L5 9.5Z" fill="currentColor" />
+              <path d="M10.5 17.5H21.5L24.5 23.5H7.5L10.5 17.5Z" fill="currentColor" fill-opacity="0.72" />
+            </svg>
+          </div>
+          <div>
+            <span class="font-display font-bold text-base tracking-wider text-white">ARK <span class="text-sky-400">FORGE</span></span>
+            <p class="text-xs text-slate-400">arkforge.in &bull; Hyderabad, Telangana, India</p>
+          </div>
+        </div>
+
+        <!-- Footer Quick Links -->
+        <nav class="flex flex-wrap gap-6 text-sm" aria-label="Footer Navigation">
+          <a href="#capabilities" class="hover:text-white transition-colors">Capabilities</a>
+          <a href="#focus" class="hover:text-white transition-colors">Products &amp; AI</a>
+          <a href="#approach" class="hover:text-white transition-colors">Approach</a>
+          <a href="#about" class="hover:text-white transition-colors">About</a>
+          <a href="#contact" class="hover:text-white transition-colors">Contact</a>
+        </nav>
+      </div>
+
+      <div class="mt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-slate-500">
+        <p>&copy; 2026 ARK Forge. All rights reserved. Hyderabad, Telangana, India.</p>
+        <p>Proprietary Software &bull; Cloud SaaS &bull; Applied AI &amp; Consultancy</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- VANILLA JAVASCRIPT (MOBILE NAV + INTERACTIVE CONTACT FORM)            -->
+  <!-- ===================================================================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Mobile Navigation Toggle
+      const menuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('menu-icon-open');
+      const iconClose = document.getElementById('menu-icon-close');
+      const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+      function toggleMobileMenu(forceClose = false) {
+        const isCurrentlyOpen = !mobileMenu.classList.contains('hidden');
+        const shouldOpen = forceClose ? false : !isCurrentlyOpen;
+
+        mobileMenu.classList.toggle('hidden', !shouldOpen);
+        iconOpen.classList.toggle('hidden', shouldOpen);
+        iconClose.classList.toggle('hidden', !shouldOpen);
+        menuBtn.setAttribute('aria-expanded', String(shouldOpen));
+      }
+
+      menuBtn.addEventListener('click', () => toggleMobileMenu());
+      mobileLinks.forEach(link => {
+        link.addEventListener('click', () => toggleMobileMenu(true));
+      });
+
+      // 2. Contact Form Handling (Web3Forms API + Graceful Preview Mode)
+      const form = document.getElementById('contact-form');
+      const keyInput = document.getElementById('web3forms-key');
+      const statusBox = document.getElementById('form-status');
+      const submitBtn = document.getElementById('submit-btn');
+      const submitBtnText = document.getElementById('submit-btn-text');
+
+      function showStatus(type, htmlMessage) {
+        statusBox.classList.remove(
+          'hidden',
+          'bg-emerald-50', 'text-emerald-900', 'border', 'border-emerald-200',
+          'bg-sky-50', 'text-sky-900', 'border-sky-200',
+          'bg-rose-50', 'text-rose-900', 'border-rose-200'
+        );
+
+        if (type === 'success') {
+          statusBox.classList.add('bg-emerald-50', 'text-emerald-900', 'border', 'border-emerald-200');
+        } else if (type === 'preview') {
+          statusBox.classList.add('bg-sky-50', 'text-sky-900', 'border', 'border-sky-200');
+        } else {
+          statusBox.classList.add('bg-rose-50', 'text-rose-900', 'border', 'border-rose-200');
+        }
+
+        statusBox.innerHTML = htmlMessage;
+      }
+
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+
+        const accessKey = keyInput.value.trim();
+        const formData = new FormData(form);
+        const payload = Object.fromEntries(formData.entries());
+
+        // If the placeholder Web3Forms key has not yet been replaced, show a clean preview confirmation
+        // and offer a one-click mailto fallback so leads are never lost during testing.
+        if (!accessKey || accessKey === 'YOUR_WEB3FORMS_ACCESS_KEY') {
+          const mailSubject = encodeURIComponent(`[ARK Forge Inquiry] ${payload.interest || 'General'} - ${payload.name}`);
+          const mailBody = encodeURIComponent(
+            `Name: ${payload.name}\nWork Email: ${payload.email}\nOrganization: ${payload.organization || 'N/A'}\nArea of Interest: ${payload.interest}\n\nProject Brief:\n${payload.message}`
+          );
+
+          showStatus(
+            'preview',
+            `<strong>Preview Mode — Message Formatted:</strong> Your brief from <strong>${payload.name}</strong> is ready. Once you paste your free Web3Forms key into <code>index.html</code>, submissions will deliver automatically. For immediate sending right now, <a href="mailto:contact@arkforge.in?subject=${mailSubject}&body=${mailBody}" class="underline font-semibold text-sky-700 hover:text-sky-900">click here to open in your email client</a>.`
+          );
+          return;
+        }
+
+        // Live Web3Forms submission
+        submitBtn.disabled = true;
+        submitBtnText.textContent = 'Sending...';
+
+        try {
+          const response = await fetch('https://api.web3forms.com/submit', {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+              'Accept': 'application/json'
+            },
+            body: JSON.stringify(payload)
+          });
+
+          const result = await response.json();
+
+          if (response.ok && result.success) {
+            showStatus(
+              'success',
+              `<strong>Thank you, ${payload.name}.</strong> Your inquiry has been sent to the ARK Forge team at <strong>contact@arkforge.in</strong>. We will get back to you within one business day.`
+            );
+            form.reset();
+          } else {
+            throw new Error(result.message || 'Submission failed');
+          }
+        } catch (err) {
+          showStatus(
+            'error',
+            `<strong>Unable to submit online right now.</strong> Please email us directly at <a href="mailto:contact@arkforge.in" class="underline font-semibold">contact@arkforge.in</a>.`
+          );
+        } finally {
+          submitBtn.disabled = false;
+          submitBtnText.textContent = 'Send Message';
+        }
+      });
+    });
+  </script>
+</body>
+</html>
